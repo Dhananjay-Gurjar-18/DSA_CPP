@@ -12,7 +12,7 @@ A1. Getting Started
 
 A2. Variables and Data Types
 ----------------------------
-- Fundamental types:
+- Fundamental types:✅
   - int
   - long long
   - float
@@ -20,32 +20,32 @@ A2. Variables and Data Types
   - char
   - bool
   - string
-- Size and range of each type
-- Integer overflow
-- Implicit and explicit type casting
-- const, auto, typedef / using
-- Useful constants: INT_MAX, INT_MIN, LLONG_MAX
+- Size and range of each type✅
+- Integer overflow-----------
+- Implicit and explicit type casting✅
+- const, auto, typedef / using✅
+- Useful constants: INT_MAX, INT_MIN, LLONG_MAX✅
 
 
 A3. Operators
 -------------
-- Arithmetic
-- Relational
-- Logical
-- Bitwise operators
-- Assignment
-- Increment and decrement
-- Ternary operator
-- Operator precedence
+- Arithmetic✅
+- Relational✅
+- Logical✅
+- Bitwise operators-----------
+- Assignment✅
+- Increment and decrement✅
+- Ternary operator✅
+- Operator precedence✅
 
 
 A4. Control Flow
 ----------------
-- Conditional statements: if, else if, else
-- switch
-- Loops: for, while, do-while
-- Loop control: break, continue
-- Nested loops
+- Conditional statements: if, else if, else✅
+- switch✅
+- Loops: for, while, do-while✅
+- Loop control: break, continue✅
+- Nested loops✅
 - Pattern printing
 
 
