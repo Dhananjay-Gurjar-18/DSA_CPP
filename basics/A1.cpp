@@ -20,7 +20,24 @@ int main()
 // Step -3 ---> Machine Code is now converted into .exe file.
 // Step -4 ---> now program is executed and output displayed.
 
-
-// To make program run : 
+// To make program run :
 // first we compile the program --> g++ filename.cpp -o any_name_of_exe_file
 // .\main.exe <-- to run the program
+
+// Fast Input/Output
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    // this lines makes code fast if not applied just the time changes nothing else
+    ios::sync_with_stdio(false);
+    cin.tie(NULL);
+
+    int n;
+    cin >> n;
+
+    cout << n;
+
+    return 0;
+}
