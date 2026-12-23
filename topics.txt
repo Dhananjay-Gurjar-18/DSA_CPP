@@ -1,0 +1,288 @@
+PART A — C++ BASICS
+===================
+
+A1. Getting Started
+-------------------
+- Program structure: #include, main(), using namespace std✅
+- Compiling and running: g++, VS Code, or another IDE✅
+- Input and output: cin, cout, endl vs "\n"✅
+- Comments✅
+- Fast I/O: ios::sync_with_stdio(false); cin.tie(NULL);✅
+
+
+A2. Variables and Data Types
+----------------------------
+- Fundamental types:
+  - int
+  - long long
+  - float
+  - double
+  - char
+  - bool
+  - string
+- Size and range of each type
+- Integer overflow
+- Implicit and explicit type casting
+- const, auto, typedef / using
+- Useful constants: INT_MAX, INT_MIN, LLONG_MAX
+
+
+A3. Operators
+-------------
+- Arithmetic
+- Relational
+- Logical
+- Bitwise operators
+- Assignment
+- Increment and decrement
+- Ternary operator
+- Operator precedence
+
+
+A4. Control Flow
+----------------
+- Conditional statements: if, else if, else
+- switch
+- Loops: for, while, do-while
+- Loop control: break, continue
+- Nested loops
+- Pattern printing
+
+
+A5. Functions
+-------------
+- Declaration and definition
+- Return types and void
+- Pass by value
+- Pass by reference
+- Pass by pointer
+- Default arguments
+- Function overloading
+- Local and global scope
+- Recursion basics
+- Inline functions
+
+
+A6. Arrays and Strings
+----------------------
+- 1D arrays
+- 2D arrays
+- Passing arrays to functions
+- C-style strings
+- std::string
+- Common string operations:
+  - length
+  - substring
+  - find
+  - compare
+  - concatenate
+
+
+A7. Pointers and Memory
+-----------------------
+- What a pointer is
+- Address operator (&)
+- Dereference operator (*)
+- Pointers and arrays
+- Pointer arithmetic
+- Pointer to pointer
+- nullptr
+- References vs pointers
+- Dynamic memory:
+  - new
+  - delete
+  - new[]
+  - delete[]
+- Stack vs heap memory
+- Memory leaks
+
+
+A8. Structs and OOP Basics
+--------------------------
+- struct: defining and using custom types
+- Classes and objects
+- Access specifiers: public, private
+- Constructors
+- Destructors
+- this pointer
+- Encapsulation
+- Inheritance
+- Polymorphism
+- Abstraction
+- Operator overloading
+- Custom comparators
+
+
+A9. Templates and Miscellaneous
+-------------------------------
+- Function templates
+- Class templates
+- Namespaces
+- Basic file I/O (optional)
+- Lambda functions
+- Common uses of lambdas with the STL
+
+
+PART B — STL (STANDARD TEMPLATE LIBRARY)
+========================================
+
+B1. Sequence Containers
+-----------------------
+- vector
+  - push_back
+  - pop_back
+  - insert
+  - erase
+  - size
+  - resize
+  - 2D vectors
+- array
+- deque
+- list
+- string
+
+
+B2. Container Adapters
+----------------------
+- stack
+  - push
+  - pop
+  - top
+- queue
+  - push
+  - pop
+  - front
+  - back
+- priority_queue
+  - Max heap
+  - Min heap with greater<int>
+  - Custom comparators
+
+
+B3. Ordered and Associative Containers
+--------------------------------------
+- set
+  - Sorted, unique elements
+- multiset
+  - Sorted, duplicate elements
+- map
+  - Key-value pairs sorted by key
+- multimap
+  - Duplicate keys sorted by key
+
+
+B4. Unordered Containers
+------------------------
+- unordered_set
+- unordered_map
+- When to use ordered containers
+- When to use unordered containers
+
+
+B5. Utility Types
+-----------------
+- pair
+  - make_pair
+- tuple
+- bitset
+
+
+B6. Iterators
+-------------
+- begin(), end()
+- rbegin(), rend()
+- Iterator types
+- advance
+- next
+- prev
+- Iterator-based loops
+- Range-based for loops
+
+
+B7. Algorithms
+--------------
+<algorithm>
+  - Sorting: sort, stable_sort
+  - Custom comparators
+  - Searching: binary_search, lower_bound, upper_bound
+  - reverse
+  - rotate
+  - swap
+  - unique
+  - min, max
+  - min_element, max_element
+  - count
+  - find
+  - fill
+  - next_permutation
+  - prev_permutation
+
+<numeric>
+  - accumulate
+  - iota
+  - __gcd / gcd
+
+
+PART C — TIME AND SPACE COMPLEXITY
+==================================
+
+C1. Fundamentals
+----------------
+- What an algorithm is
+- Why algorithm efficiency matters
+- Counting operations
+- Time complexity
+- Space complexity
+- Time complexity vs space complexity
+
+
+C2. Asymptotic Notation
+-----------------------
+- Big O: upper bound
+- Omega: lower bound
+- Theta: tight bound
+- Best case
+- Average case
+- Worst case
+
+
+C3. Common Complexities
+-----------------------
+- O(1) — constant
+- O(log n) — logarithmic
+- O(n) — linear
+- O(n log n) — linearithmic
+- O(n²) — quadratic
+- O(2ⁿ) — exponential
+- O(n!) — factorial
+- How to rank these complexities
+- What each complexity looks like in code
+
+
+C4. Analysing Code
+------------------
+- Single loops
+- Nested loops
+- Loops with doubling or halving variables
+- Consecutive statements
+- Nested statements
+- Basic complexity analysis of recursion
+- Space used by variables
+- Space used by arrays
+- Recursion stack space
+
+
+C5. Complexity of STL Operations
+--------------------------------
+- vector
+  - Access: O(1)
+  - Insert at the end: O(1) amortized
+  - Insert in the middle: O(n)
+- set / map: O(log n)
+- unordered_map
+  - Average: O(1)
+  - Worst case: O(n)
+- sort: O(n log n)
+- priority_queue
+  - Push: O(log n)
+  - Pop: O(log n)
