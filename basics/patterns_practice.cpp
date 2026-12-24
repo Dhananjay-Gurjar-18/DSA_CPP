@@ -224,13 +224,11 @@ void pattern_11(int a)
         cout << endl;
         for (int j = 0; j < i; j++)
         {
-            cout << char(letter+a);
+            cout << char(letter + a);
         }
         letter--;
     }
 }
-
-
 
 // PATTERN 12 — RIGHT ANGLE INVERTED CHARACTER TRIANGLE PATTERN
 
@@ -239,6 +237,17 @@ void pattern_11(int a)
 //   * * *
 // * * * *
 
+void pattern_12(int a)
+{
+    for (int i = 0; i < a; i++)
+    {
+        cout << endl;
+        for (int j = 0; j < a; j++)
+        {
+            
+        }
+    }
+}
 // PATTERN 13 — RIGHT ANGLE REVERSE CHARACTER TRIANGLE PATTERN
 
 // * * * *
