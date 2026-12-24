@@ -230,30 +230,52 @@ void pattern_11(int a)
     }
 }
 
-// PATTERN 12 — RIGHT ANGLE INVERTED CHARACTER TRIANGLE PATTERN
+// PATTERN 12 — RIGHT ANGLE REVERSE CHARACTER TRIANGLE PATTERN
+
+// * * * *
+// * * *
+// * *
+// *
+
+void pattern_12(int a)
+{
+    int c = a;
+    for (int i = 0; i < a; i++)
+    {
+        cout << endl;
+        c--;
+        for (int j = 0; j < c + 1; j++)
+        {
+            cout << char('*');
+        }
+    }
+    cout << endl;
+    cout << "Pattern -13" << endl;
+}
+// PATTERN 13 — RIGHT ANGLE INVERTED CHARACTER TRIANGLE PATTERN
 
 //       *
 //     * *
 //   * * *
 // * * * *
 
-void pattern_12(int a)
+void pattern_13(int a)
 {
-    for (int i = 0; i < a; i++)
+    int d = a;
+    for (int i = 0; i <= a; i++)
     {
         cout << endl;
-        for (int j = 0; j < a; j++)
+        d--;
+        for (int j = 0; j <= d + 1; j++)
         {
-            
+            cout << " ";
+        }
+        for (int k = 0; k <= i; k++)
+        {
+            cout << "*";
         }
     }
 }
-// PATTERN 13 — RIGHT ANGLE REVERSE CHARACTER TRIANGLE PATTERN
-
-// * * * *
-// * * *
-// * *
-// *
 
 // PATTERN 14 — NUMBER PYRAMID PATTERN
 
@@ -262,12 +284,39 @@ void pattern_12(int a)
 //   1 2 3 2 1
 // 1 2 3 4 3 2 1
 
+void pattern_14(int a)
+{
+    int d = a;
+    for (int i = 0; i <= a; i++)
+    {
+        cout << endl;
+        d--;
+        for (int j = 0; j < d + 1; j++)
+        {
+            cout << " ";
+        }
+        for (int k = 0; k < i; k++)
+        {
+            cout << k + 1;
+        }
+        for (int l = 1; l < i; l++)
+        {
+            cout << i - l;
+        }
+    }
+}
+
 // PATTERN 15 — DABANGG PATTERN
 
 // 1 2 3 4 3 2 1
 // 1 2 3 * * 3 2 1
 // 1 2 * * * * 2 1
 // 1 * * * * * * 1
+
+void pattern_15(int a)
+{
+    
+}
 
 int main()
 {
@@ -284,9 +333,9 @@ int main()
     pattern_9(a);
     pattern_10(a);
     pattern_11(a);
-    // pattern_12(a);
-    // pattern_13(a);
-    // pattern_14(a);
+    pattern_12(a);
+    pattern_13(a);
+    pattern_14(a);
     // pattern_15(a);
 
     return 0;
