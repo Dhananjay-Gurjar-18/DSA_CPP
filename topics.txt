@@ -46,7 +46,7 @@ A4. Control Flow
 - Loops: for, while, do-while✅
 - Loop control: break, continue✅
 - Nested loops✅
-- Pattern printing
+- Pattern printing✅
 
 
 A5. Functions
