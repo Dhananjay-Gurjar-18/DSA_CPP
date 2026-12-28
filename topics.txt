@@ -53,9 +53,9 @@ A5. Functions
 -------------
 - Declaration and definition✅
 - Return types and void✅
-- Pass by value
-- Pass by reference
-- Pass by pointer
+- Pass by value✅
+- Pass by reference✅
+- Pass by pointer✅
 - Default arguments
 - Function overloading
 - Local and global scope
