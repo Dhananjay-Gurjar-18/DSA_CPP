@@ -56,9 +56,9 @@ A5. Functions
 - Pass by value✅
 - Pass by reference✅
 - Pass by pointer✅
-- Default arguments
-- Function overloading
-- Local and global scope
+- Default arguments✅
+- Function overloading✅
+- Local and global scope✅
 - Recursion basics
 - Inline functions
 
