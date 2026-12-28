@@ -79,6 +79,21 @@ int result(int a, int b, int c, int d)
     cout << percent << endl;
 }
 
+// Recursion basics : function which calls himself only as a function.
+// first for function define base case
+// then how can calling back a function help me
+// return the same function in the same way
+int sum(int n)
+{
+    if (n == 0)
+    {
+        return 0;
+    }
+
+    return n + sum(n - 1);
+}
+
+// inline functions : function which directly calls code instead calling function
 int main()
 {
     // function call :
@@ -111,11 +126,8 @@ int main()
     result(45, 65);
     result(45, 65, 78);
     result(45, 65, 78, 87);
+
+    // Recursion
+    cout << sum(5);
     return 0;
 }
-
-// Recursion basics : function which calls himself only as a function.
-// first for function define base case
-// then how can calling back a function help me
-// return the same function in the same way
-// 
