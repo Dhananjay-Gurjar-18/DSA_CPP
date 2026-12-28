@@ -55,8 +55,29 @@ void pass_by_pointer(int *k)
     cout << "Value inside Pass By Pointer : " << *k << endl;
 }
 
-// default arguments : these are already present values in the function 
+// default arguments : these are already present values in the function
+void subtract(int a, int b = 100)
+{
+    cout << "Subtraction :" << a - b;
+}
 
+// Function Overloading : same function but different arguments
+
+int result(int a, int b)
+{
+    int percent = (a + b) / 100;
+    cout << percent << endl;
+}
+int result(int a, int b, int c)
+{
+    int percent = (a + b + c) / 100;
+    cout << percent << endl;
+}
+int result(int a, int b, int c, int d)
+{
+    int percent = (a + b + c + d) / 100;
+    cout << percent << endl;
+}
 
 int main()
 {
@@ -83,5 +104,18 @@ int main()
     pass_by_pointer(&u);
     cout << "Value is changed from 96 to --> " << u << endl;
 
+    // default Arguments
+    subtract(6); // uses b there as default set in the function
+
+    // function Overloading
+    result(45, 65);
+    result(45, 65, 78);
+    result(45, 65, 78, 87);
     return 0;
 }
+
+// Recursion basics : function which calls himself only as a function.
+// first for function define base case
+// then how can calling back a function help me
+// return the same function in the same way
+// 
