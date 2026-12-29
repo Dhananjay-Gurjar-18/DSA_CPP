@@ -59,14 +59,14 @@ A5. Functions
 - Default arguments✅
 - Function overloading✅
 - Local and global scope✅
-- Recursion basics
-- Inline functions
+- Recursion basics✅
+- Inline functions✅
 
 
 A6. Arrays and Strings
 ----------------------
-- 1D arrays
-- 2D arrays
+- 1D arrays✅
+- 2D arrays✅
 - Passing arrays to functions
 - C-style strings
 - std::string
