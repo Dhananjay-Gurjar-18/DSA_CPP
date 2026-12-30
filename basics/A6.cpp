@@ -33,7 +33,7 @@ void array_2D_final(int nums_012[][4], int rows)
 // Passing a vector in array :
 void print_array(vector<int> &num)
 {
-    for (int i = 0; i <= num.size(); i++)
+    for (int i = 0; i < num.size(); i++)
     {
         cout << num[i] << " ";
     }
@@ -79,7 +79,9 @@ int main()
 
     array_2D_final(nums_2D, 2);
 
-    //Passing Vector in array :
-    int vect
+    // Passing Vector in array :
+    vector<int> nm = {12, 33, 22, 450};
+    print_array(nm);
+
     return 0;
 }
