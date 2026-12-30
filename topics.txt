@@ -67,7 +67,7 @@ A6. Arrays and Strings
 ----------------------
 - 1D arrays✅
 - 2D arrays✅
-- Passing arrays to functions
+- Passing arrays to functions✅
 - C-style strings
 - std::string
 - Common string operations:
