@@ -5,6 +5,15 @@
 
 // Traversing an array : accessing all the elements of an array
 
+// Passing Array to Functions :
+void printArray(int arr_trial[], int n)
+{
+    for (int i = 0; i < n; i++)
+    {
+        cout << arr_trial[i] << " ";
+    }
+}
+
 #include <iostream>
 using namespace std;
 
@@ -28,7 +37,7 @@ int main()
         {4, 5, 6},
     };
 
-    // Traversing 2D array 
+    // Traversing 2D array
     for (int i = 0; i < 2; i++)
     {
         for (int j = 0; j < 3; j++)
@@ -38,6 +47,10 @@ int main()
         cout << endl;
     }
 
+    // Passing array :
+    int nums[] = {10, 20, 30, 40, 50, 60, 70};
+
+    printArray(nums, 7);
 
     return 0;
 }
