@@ -286,3 +286,179 @@ C5. Complexity of STL Operations
 - priority_queue
   - Push: O(log n)
   - Pop: O(log n)
+
+
+PART D — PROBLEM-SOLVING TECHNIQUES
+===================================
+
+D1. Basic Maths for DSA
+-----------------------
+⬜ Digit manipulation
+⬜ GCD and LCM (Euclidean algorithm)
+⬜ Prime checking
+⬜ Sieve of Eratosthenes
+⬜ Modular arithmetic
+⬜ Fast exponentiation
+
+D2. Bit Manipulation
+--------------------
+⬜ Set, clear, toggle and check a bit
+⬜ Count set bits
+⬜ Power of two check
+⬜ XOR tricks
+⬜ Subsets using bitmasks
+
+D3. Array Techniques
+--------------------
+⬜ Traversal, insertion and deletion
+⬜ Prefix sum and difference array
+⬜ Two pointers
+⬜ Sliding window (fixed and variable)
+⬜ Kadane's algorithm
+⬜ Dutch national flag
+⬜ Merge intervals
+⬜ Matrix problems: transpose, rotate, spiral
+
+D4. String Algorithms
+---------------------
+⬜ Palindromes and anagrams
+⬜ Character frequency
+⬜ KMP algorithm
+⬜ Rabin-Karp
+⬜ Z algorithm
+
+D5. Searching
+-------------
+⬜ Linear search
+⬜ Binary search (iterative and recursive)
+⬜ First and last occurrence
+⬜ Search in rotated sorted array
+⬜ Binary search on answer
+
+D6. Sorting
+-----------
+⬜ Bubble, selection and insertion sort
+⬜ Merge sort
+⬜ Quick sort
+⬜ Counting and radix sort
+⬜ Stable vs unstable sorting
+
+D7. Recursion and Backtracking
+------------------------------
+⬜ Recursion tree
+⬜ Subsets and subsequences
+⬜ Permutations and combinations
+⬜ N-Queens
+⬜ Sudoku solver
+⬜ Rat in a maze
+
+D8. Hashing
+-----------
+⬜ Hash functions
+⬜ Collision handling: chaining, open addressing
+⬜ Frequency counting
+⬜ Prefix sum with hashmap
+
+
+PART E — DATA STRUCTURES
+========================
+
+E1. Linked Lists
+----------------
+⬜ Singly, doubly and circular
+⬜ Insert, delete, search
+⬜ Reverse a linked list
+⬜ Fast and slow pointers
+⬜ Cycle detection
+⬜ Merge two sorted lists
+
+E2. Stacks
+----------
+⬜ Using array and linked list
+⬜ Balanced parentheses
+⬜ Infix, prefix and postfix
+⬜ Monotonic stack (next greater element)
+
+E3. Queues
+----------
+⬜ Using array and linked list
+⬜ Circular queue
+⬜ Deque
+⬜ Sliding window maximum
+
+E4. Trees
+---------
+⬜ Binary tree basics
+⬜ Preorder, inorder, postorder
+⬜ Level order traversal
+⬜ Height and diameter
+⬜ Tree views
+⬜ Lowest common ancestor
+
+E5. Binary Search Trees
+-----------------------
+⬜ Search, insert, delete
+⬜ Validate a BST
+⬜ Kth smallest element
+⬜ Balanced trees: AVL, Red-Black (concept)
+
+E6. Heaps
+---------
+⬜ Heapify, insert, delete
+⬜ Heap sort
+⬜ Top K elements
+⬜ Median of a data stream
+
+E7. Tries
+---------
+⬜ Insert and search
+⬜ Prefix search
+⬜ Maximum XOR problem
+
+
+PART F — ADVANCED ALGORITHMS
+============================
+
+F1. Greedy
+----------
+⬜ Activity selection
+⬜ Fractional knapsack
+⬜ Job sequencing
+⬜ Huffman coding
+
+F2. Graphs
+----------
+⬜ Representation: adjacency list and matrix
+⬜ BFS and DFS
+⬜ Connected components
+⬜ Cycle detection
+⬜ Topological sort
+⬜ Shortest path: Dijkstra, Bellman-Ford, Floyd-Warshall
+⬜ Disjoint Set Union
+⬜ Minimum spanning tree: Prim, Kruskal
+
+F3. Dynamic Programming
+-----------------------
+⬜ Memoization vs tabulation
+⬜ 1D DP: Fibonacci, climbing stairs, house robber
+⬜ Grid DP
+⬜ Knapsack: 0/1 and unbounded
+⬜ Longest common subsequence
+⬜ Longest increasing subsequence
+⬜ DP on strings, trees and stocks
+⬜ Matrix chain multiplication
+
+F4. Range Queries (optional)
+----------------------------
+⬜ Segment tree
+⬜ Fenwick tree
+⬜ Sparse table
+
+
+PART G — PRACTICE AND INTERVIEW PREP
+====================================
+⬜ Solve easy, then medium, then hard problems
+⬜ Practise on LeetCode or GeeksforGeeks
+⬜ Revise mistakes every week
+⬜ Take timed mock tests
+⬜ Explain your approach and complexity aloud
