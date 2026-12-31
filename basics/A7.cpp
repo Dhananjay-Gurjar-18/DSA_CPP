@@ -1,0 +1,1 @@
+// Pointers : this basically stores the memory address depending on the program. 
