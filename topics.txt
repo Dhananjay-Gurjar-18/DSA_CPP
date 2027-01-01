@@ -84,11 +84,11 @@ A7. Pointers and Memory
 - Address operator (&)✅
 - Dereference operator (*)✅
 - Pointers and arrays✅
-- Pointer arithmetic
-- Pointer to pointer
-- nullptr
-- References vs pointers
-- Dynamic memory:
+- Pointer arithmetic✅
+- Pointer to pointer✅
+- nullptr✅
+- References vs pointers✅
+- Dynamic memory:-----------
   - new
   - delete
   - new[]
