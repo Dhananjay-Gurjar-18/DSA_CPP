@@ -80,10 +80,10 @@ A6. Arrays and Strings
 
 A7. Pointers and Memory
 -----------------------
-- What a pointer is
-- Address operator (&)
-- Dereference operator (*)
-- Pointers and arrays
+- What a pointer is✅
+- Address operator (&)✅
+- Dereference operator (*)✅
+- Pointers and arrays✅
 - Pointer arithmetic
 - Pointer to pointer
 - nullptr
