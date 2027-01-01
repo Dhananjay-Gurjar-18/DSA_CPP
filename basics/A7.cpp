@@ -1,3 +1,4 @@
+// Dynamic memory is left and to be read again
 #include <iostream>
 #include <string>
 #include <vector>
@@ -18,12 +19,14 @@ using namespace std;
 // more are there i.e.
 // Increment Operator : q++
 // Decrement Operator : q--
-//p + i : this takes you to the pointer value now.
-// q - p : this gives hows many number comes in between 
+// p + i : this takes you to the pointer value now.
+// q - p : this gives hows many number comes in between
 
-// Pointer to Pointer : 
+// Pointer to Pointer :
 // Pointer that stores pointer's address.
 
+// Null Pointer :
+// Pointer that points to nothing.
 
 int main()
 {
@@ -32,7 +35,7 @@ int main()
     // p = &a = address of the variable a
     // p - pointer , & address of a
 
-    // & --> give me the address , * --> go on the address and access the pointer
+    // & --> give me the address , * --> go on the address and give me the value
     // Pointer value --> address
     cout << p << endl;
     // Address of A
@@ -58,7 +61,7 @@ int main()
     int *q = c;
     q++;
 
-    // Pointer to Pointer : 
+    // Pointer to Pointer :
     int d = 1002;
     int *e = &d;
     int **k = &e;
@@ -66,10 +69,20 @@ int main()
     // Value of d
     cout << "Value Of D : " << d << endl;
     // Address of D
-    cout << "Address Of D : "<< e << endl;
+    cout << "Address Of D : " << e << endl;
     // Value of *e --> value at address e
-    cout << "Access Value using Pointer : "<< *e << endl;
-    // Value 
+    cout << "Access Value using Pointer : " << *e << endl;
+    // Value at address e
     cout << "Access Value using Pointer to Pointer : " << **k << endl;
+
+    // NUllptr
+    int *z = nullptr;
+    // USECASE :
+    if (z == nullptr)
+    {
+        cout << "Pointer is Empty" << endl;
+    }
+
+
 
 }
